@@ -6681,6 +6681,10 @@ function dslc_module_blog_output( $atts, $content = null ) {
 
 	/* CUSTOM START */
 
+	if ( ! isset( $options['main_location'] ) ) {
+		$options['main_location'] = 'bellow';
+	}
+
 	if ( ! isset( $options['excerpt_length'] ) ) { $options['excerpt_length'] = 20;
 	}
 
