@@ -42,7 +42,7 @@
   "dependencies": {
     "@babel/plugin-transform-class-properties": "^7.27.1",
     "animejs": "^4.2.2",
-    "dompurify": "^3.4.16",
+    "dompurify": "^3.5.0",
     "sortablejs": "^1.15.6"
   },
   "overrides": {
