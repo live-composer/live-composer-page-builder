@@ -5805,6 +5805,10 @@ function dslc_module_posts_output( $atts, $content = null ) {
 		$options['excerpt_length'] = 20;
 	}
 
+	if ( ! isset( $options['main_location'] ) ) {
+		$options['main_location'] = 'bellow';
+	}
+
 		$post_type = array();
 
 	if ( isset( $options['post_type'] ) ) {
